@@ -1,0 +1,13 @@
+{
+  "author": {
+    "public_key": "624d987943b040cc4c7a726ed0bc11c18c02d1949586f4723e493396b43d8497",
+    "signature": "0ca1d0b3e7f5f7bfa1b2e3f60c0e4ab7877aafc8d43e15472c7e49c358db733d098fb98c6dceb758a5c52b49e70e83b07b8d788ea599ed74fc022234a4075600"
+  },
+  "digest": "5265956f4a5f46fe7148178349f6b32b826c08f7806ef9febbc9acc1ea0e4463",
+  "format_version": 2,
+  "plugin_id": "stripe_checkout",
+  "plugin_version": "1.1.0",
+  "workshop": {
+    "signature": "c3b4a762f970b25c8562d58e468bcc296964477dd223030639487e136ff5badcce7c2824e97c62544dbf7354b2d952f5f104227ac134cb7c0a27c42226698302"
+  }
+}
