@@ -12,3 +12,7 @@ The plugin never stores card data: payments are completed on Stripe's hosted pag
 
 - 1.1.0: Adds a debug logging switch and clearer settings descriptions.
 - 1.0.0: Initial release.
+
+## License
+
+GNU Affero General Public License v3.0 (see [LICENSE](LICENSE)), the same as ZenShop.
