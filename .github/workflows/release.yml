@@ -1,6 +1,6 @@
 # Release for the ZenShop Workshop (signature format 4: the Workshop imports a tag of this public repository).
 #
-# Every push to main reads `version` in plugin.py. When tag vX.Y.Z does not exist yet, it checks the plugin
+# Every push to main reads `version` in plugin.py. When tag vX.Y.Z does not exist yet, it runs the plugin tests
 # against the ZenShop core, then creates the tag and the GitHub release "stripe_checkout X.Y.Z" on the pushed
 # commit. Otherwise it does nothing. Versions are immutable on the Workshop: to release, bump `version`
 # in plugin.py and push.
@@ -109,9 +109,9 @@ jobs:
           mkdir -p "core/app/plugins/$PLUGIN_PACKAGE"
           rsync -a --exclude .git --exclude .github --exclude tests plugin/ "core/app/plugins/$PLUGIN_PACKAGE/"
 
-      - name: Check that the core imports the plugin
+      - name: Run the plugin tests with the core fixtures
         working-directory: core
-        run: python -c "import app.plugins.stripe_checkout.plugin"
+        run: python -m pytest -q -p tests.conftest ../plugin/tests
 
   release:
     needs: [check, test]

@@ -1,4 +1,4 @@
-"""Stripe Checkout: Accept cards, Apple Pay, Google Pay and SEPA debit with a single hosted checkout."""
+"""Stripe Checkout sample: declares settings and permissions only, no payment flow."""
 
 from typing import Any, Dict, List
 
@@ -8,8 +8,8 @@ from app.core.plugin_contracts import BasePlugin
 class StripeCheckoutPlugin(BasePlugin):
     id = "stripe_checkout"
     name = "Stripe Checkout"
-    version = "1.1.0"
-    description = "Accept cards, Apple Pay, Google Pay and SEPA debit with a single hosted checkout."
+    version = "1.1.1"
+    description = "Sample plugin: Stripe Checkout settings and permissions. It does not process payments."
     author = "acme_labs"
 
     def get_permissions(self) -> List[Dict[str, str]]:
